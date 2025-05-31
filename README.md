@@ -3,13 +3,33 @@ O Simple Payment é uma aplicação desenvolvida para simplificar as transferenc
 Este projeto foi resultado de um teste proposto pelo PicPay com intuito de selecionar desenvolvedores, sejam eles Pleno,
 Senior ou Junior.
 
-## ✔️ Técnicas e tecnologias utilizadas
+## Funcionalidades
 
-<img src="https://img.shields.io/badge/-Java-%23333?style=for-the-badge&logo=java&logoColor=white" target="_blank"></a>
-<br>
-<img src="https://img.shields.io/badge/-Spring-%23333?style=for-the-badge&logo=spring&logoColor=white" target="_blank"></a>
+- **Processamento de dados**: Extrai e transforma os dados do XML.
+- **Armazenamento**: Persiste os dados extraidos no banco de dados.
 
-## 🛠️ Abrir e rodar o projeto
+## Tecnologias Utilizadas
 
-Para abrir e rodar o projeto basta utilizar o intelliJ e baixar as dependencias do maven contidas no `pom.xml`.
-Depois de rodar acesse http://localhost:8080/ no seu navegador. 
+| Tecnologia       | Descrição                                              |
+|------------------|--------------------------------------------------------|
+| Spring Boot      | Framework principal da aplicação                       |
+| Java             | Tecnologia principal da aplicação                      |
+| Postman          | Tecnologia utilizada para testar as requisições HTTP   |
+
+## Instruções de Execução
+
+### 1. **Clonar o Repositório**
+Primeiro, clone o repositório para o seu ambiente local:
+   ```bash
+   git clone https://github.com/seu-usuario/Simple-Payment.git
+   ```
+
+### 2. **Executar a Aplicação**
+Se você estiver usando **Maven**, execute o seguinte comando para rodar a aplicação:
+   ```bash
+   mvn spring-boot:run
+   ```
+
+Ou, se estiver utilizando **IntelliJ** ou **Eclipse**, basta clicar em **Run** para iniciar o servidor.
+
+
